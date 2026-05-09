@@ -63,14 +63,14 @@ Yes, see `Dockerfile`.
 Yes, see `nb/results.ipynb` where the ARIMA and SARIMA model results are compared to the actual revenue.
 
 ## Certificate
-[IBM AI Enterprise Workflow Specialization](https://www.coursera.org/)
+[IBM AI Enterprise Workflow Specialization](https://www.coursera.org/account/accomplishments/specialization/3SY2DX54DRWO)
 
-- [AI Workflow: Business Priorities and Data Ingestion](https://www.coursera.org/)
-- [AI Workflow: Data Analysis and Hypothesis Testing](https://www.coursera.org/)
-- [AI Workflow: Feature Engineering and Bias Detection](https://www.coursera.org/)
-- [AI Workflow: Machine Learning, Visual Recognition and NLP](https://www.coursera.org/)
-- [AI Workflow: Enterprise Model Deployment](https://www.coursera.org/)
-- [AI Workflow: AI in Production](https://www.coursera.org/)
+- [AI Workflow: Business Priorities and Data Ingestion](https://www.coursera.org/account/accomplishments/certificate/29UH2X64LV4F)
+- [AI Workflow: Data Analysis and Hypothesis Testing](https://www.coursera.org/account/accomplishments/certificate/A2ZX7JDLQKV0)
+- [AI Workflow: Feature Engineering and Bias Detection](https://www.coursera.org/account/accomplishments/certificate/0WN8U8SIWQOW)
+- [AI Workflow: Machine Learning, Visual Recognition and NLP](https://www.coursera.org/account/accomplishments/certificate/QSYJXSRTMKRT)
+- [AI Workflow: Enterprise Model Deployment](https://www.coursera.org/account/accomplishments/certificate/S93XM8CIW3YJ)
+- [AI Workflow: AI in Production](https://www.coursera.org/account/accomplishments/certificate/JORYABEBP754)
 
 ## References
 [IBM AI Enterprise Workflow Specialization](https://www.coursera.org/specializations/ibm-ai-workflow)
